@@ -1,7 +1,57 @@
+import { timingSafeEqual } from "crypto";
 import { NextResponse } from "next/server";
 import { SITE_CONFIG } from "@/config/site";
 
+function isAuthorized(request: Request): boolean {
+  const configuredSecret = process.env.INDEXNOW_SECRET?.trim();
+  if (!configuredSecret) {
+    return false;
+  }
+
+  const headerSecret = request.headers.get("x-indexnow-secret")?.trim();
+  const authHeader = request.headers.get("authorization")?.trim();
+  const bearerSecret = authHeader?.toLowerCase().startsWith("bearer ")
+    ? authHeader.slice(7).trim()
+    : undefined;
+
+  const providedSecret = headerSecret || bearerSecret;
+  if (!providedSecret) {
+    return false;
+  }
+
+  const expectedBuf = Buffer.from(configuredSecret, "utf8");
+  const providedBuf = Buffer.from(providedSecret, "utf8");
+  if (expectedBuf.length !== providedBuf.length) {
+    return false;
+  }
+
+  return timingSafeEqual(expectedBuf, providedBuf);
+}
+
 export async function GET() {
+  return NextResponse.json(
+    {
+      success: false,
+      error: "Method Not Allowed. Use POST with valid authentication.",
+    },
+    {
+      status: 405,
+      headers: { Allow: "POST" },
+    }
+  );
+}
+
+export async function POST(request: Request) {
+  if (!isAuthorized(request)) {
+    return NextResponse.json(
+      {
+        success: false,
+        error: "Unauthorized",
+      },
+      { status: 401 }
+    );
+  }
+
   const host = "cycespecialistas.com";
   const key = "a8f3b92c4e1d706598c12e34fa5b67cd";
   const keyLocation = `${SITE_CONFIG.domainUrl}/${key}.txt`;
@@ -39,6 +89,17 @@ export async function GET() {
         urlList,
       }),
     });
+
+    if (!response.ok) {
+      return NextResponse.json(
+        {
+          success: false,
+          status: response.status,
+          error: "IndexNow upstream rejected the submission",
+        },
+        { status: response.status }
+      );
+    }
 
     return NextResponse.json({
       success: true,

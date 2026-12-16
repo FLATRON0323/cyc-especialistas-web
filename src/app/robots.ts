@@ -7,6 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: ["/api/"],
       },
       {
         userAgent: [
@@ -25,6 +26,7 @@ export default function robots(): MetadataRoute.Robots {
           "ClaudeBot"
         ],
         allow: "/",
+        disallow: ["/api/"],
       },
     ],
     sitemap: `${SITE_CONFIG.domainUrl}/sitemap.xml`,

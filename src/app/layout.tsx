@@ -22,12 +22,14 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domainUrl),
-  title: "Mantenimiento de Impresoras y Computadores en Medellín, Bello y Envigado | C&C Especialistas",
-  description: "Servicio técnico especializado en mantenimiento y reparación de impresoras Epson, Canon, HP, Brother y Kyocera, y computadores en Medellín, Bello, Envigado y todo el Valle de Aburrá. Atención en taller y a domicilio para empresas. WhatsApp +57 305 456 8996.",
-  keywords: "reparación de impresoras Medellín, mantenimiento de computadores Bello, servicio técnico impresoras Envigado, destape cabezales Epson, reset almohadillas, repotenciación SSD RAM",
-  authors: [{ name: SITE_CONFIG.name, url: SITE_CONFIG.domainUrl }],
+  title: "Reparación de impresoras y computadores en el Valle de Aburrá | C&C Especialistas",
+  description:
+    "Servicio técnico en taller (Santa Cruz, Medellín) y a domicilio en los 9 municipios del Valle de Aburrá. 18+ años de experiencia. Diagnóstico en taller desde $40.000 abonable; domicilio $90.000–$120.000 según caso. WhatsApp +57 305 456 8996.",
+  keywords:
+    "reparación de impresoras Valle de Aburrá, reparación de impresoras Medellín, mantenimiento de impresoras Bello, mantenimiento de computadores Medellín, destape cabezales Epson, reset almohadillas, actualización SSD RAM",
+  authors: [{ name: `${SITE_CONFIG.founderName} — ${SITE_CONFIG.name}`, url: SITE_CONFIG.domainUrl }],
   creator: SITE_CONFIG.name,
-  publisher: SITE_CONFIG.legalName,
+  publisher: SITE_CONFIG.name,
   category: "Technology",
   robots: {
     index: true,
@@ -50,16 +52,17 @@ export const metadata: Metadata = {
     "ICBM": `${SITE_CONFIG.geo.latitude}, ${SITE_CONFIG.geo.longitude}`,
   },
   openGraph: {
-    title: "C&C Especialistas en Impresión y Computadores | Medellín, Bello y Valle de Aburrá",
-    description: "Más de 18 años de experiencia en reparación de impresoras Epson, Canon, HP, Brother, Kyocera y computadores. Taller en Medellín y domicilio empresarial en todo el Valle de Aburrá.",
+    title: "Reparación de impresoras y computadores en el Valle de Aburrá | C&C Especialistas",
+    description:
+      "Taller en Santa Cruz (Medellín) y atención a domicilio en los 9 municipios del Valle de Aburrá. Diagnóstico en taller desde $40.000 abonable; domicilio $90.000–$120.000 según caso.",
     url: SITE_CONFIG.domainUrl,
     siteName: SITE_CONFIG.name,
     images: [
       {
         url: "/logo.webp",
-        width: 800,
-        height: 600,
-        alt: "Logo C&C Especialistas",
+        width: 512,
+        height: 402,
+        alt: "Logo C&C Especialistas en Impresión y Computadores",
       },
     ],
     locale: "es_CO",
@@ -67,8 +70,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "C&C Especialistas en Impresión y Computadores",
-    description: "Servicio técnico especializado en mantenimiento de impresoras y computadores en Medellín, Bello y Envigado.",
+    title: "Reparación de impresoras y computadores en el Valle de Aburrá | C&C Especialistas",
+    description:
+      "Taller en Santa Cruz (Medellín) y atención a domicilio en los 9 municipios del Valle de Aburrá. WhatsApp +57 305 456 8996.",
     images: ["/logo.webp"],
   },
 };
@@ -83,155 +87,158 @@ export default function RootLayout({
       "@context": "https://schema.org",
       "@type": "WebSite",
       "@id": `${SITE_CONFIG.domainUrl}/#website`,
-      "name": SITE_CONFIG.name,
-      "alternateName": "C&C Especialistas",
-      "url": SITE_CONFIG.domainUrl,
-      "inLanguage": "es-CO",
+      name: SITE_CONFIG.name,
+      alternateName: SITE_CONFIG.shortName,
+      url: SITE_CONFIG.domainUrl,
+      inLanguage: "es-CO",
     },
     {
       "@context": "https://schema.org",
-      "@type": "ComputerStore",
+      "@type": "LocalBusiness",
       "@id": `${SITE_CONFIG.domainUrl}/#localbusiness`,
-      "name": SITE_CONFIG.name,
-      "url": SITE_CONFIG.domainUrl,
-      "image": `${SITE_CONFIG.domainUrl}/logo.webp`,
-      "telephone": `+${SITE_CONFIG.phoneRaw}`,
-      "currenciesAccepted": "COP",
-      "paymentAccepted": "Efectivo, Transferencia Bancaria, Nequi, Bancolombia",
-      "priceRange": "$$",
-      "address": {
+      name: SITE_CONFIG.name,
+      founder: {
+        "@type": "Person",
+        name: SITE_CONFIG.founderName,
+      },
+      url: SITE_CONFIG.domainUrl,
+      image: `${SITE_CONFIG.domainUrl}/logo.webp`,
+      telephone: `+${SITE_CONFIG.phoneRaw}`,
+      email: SITE_CONFIG.email,
+      currenciesAccepted: "COP",
+      priceRange: "$$",
+      address: {
         "@type": "PostalAddress",
-        "streetAddress": "Cl. 102 #49C-53 Int. 301, Santa Cruz",
-        "addressLocality": "Medellín",
-        "addressRegion": "Antioquia",
-        "postalCode": "050003",
-        "addressCountry": "CO"
+        streetAddress: "Cl. 102 #49C-53 Int. 301, Santa Cruz",
+        addressLocality: "Medellín",
+        addressRegion: "Antioquia",
+        postalCode: "050003",
+        addressCountry: "CO",
       },
-      "geo": {
+      geo: {
         "@type": "GeoCoordinates",
-        "latitude": SITE_CONFIG.geo.latitude,
-        "longitude": SITE_CONFIG.geo.longitude
+        latitude: SITE_CONFIG.geo.latitude,
+        longitude: SITE_CONFIG.geo.longitude,
       },
-      "openingHoursSpecification": [
+      openingHoursSpecification: [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "08:00",
-          "closes": "18:00"
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          opens: "08:00",
+          closes: "18:00",
         },
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "08:00",
-          "closes": "14:00"
+          dayOfWeek: "Saturday",
+          opens: "08:00",
+          closes: "14:00",
         },
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "09:00",
-          "closes": "14:00"
-        }
+          dayOfWeek: "Sunday",
+          opens: "09:00",
+          closes: "14:00",
+        },
       ],
-      "hasMap": SITE_CONFIG.googleMapsUrl,
-      "areaServed": SITE_CONFIG.coverage,
-      "sameAs": [
+      specialOpeningHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          validFrom: "2026-12-25",
+          validThrough: "2026-12-25",
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          validFrom: "2027-01-01",
+          validThrough: "2027-01-01",
+        },
+      ],
+      hasMap: SITE_CONFIG.googleMapsUrl,
+      areaServed: SITE_CONFIG.coverage.map((municipality) => ({
+        "@type": "City",
+        name: `${municipality}, Antioquia`,
+      })),
+      sameAs: [
         SITE_CONFIG.youtube,
         SITE_CONFIG.facebook,
         SITE_CONFIG.instagram,
         SITE_CONFIG.tiktok,
-        SITE_CONFIG.cylexUrl
+        SITE_CONFIG.cylexUrl,
       ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.7",
-        "reviewCount": "17",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Carlos Mario Restrepo" },
-          "datePublished": "2026-09-15",
-          "reviewBody": "Excelente servicio. Desbloquearon las almohadillas de mi Epson L3250 y le hicieron lavado de cabezal. Quedó imprimiendo como nueva y me la entregaron el mismo día.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Dra. Carolina Montoya - Consultorio Envigado" },
-          "datePublished": "2026-10-02",
-          "reviewBody": "Muy cumplidos y profesionales. Recogieron la impresora láser HP en nuestro consultorio en Envigado, cambiaron el fusor y entregaron con factura electrónica y garantía.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          }
-        }
-      ],
-      "knowsAbout": [
+      knowsAbout: [
         "Reparación de impresoras Epson EcoTank",
-        "Mantenimiento de impresoras láser HP, Brother y Kyocera",
-        "Destape ultrasónico de cabezales e inyectores",
-        "Reseteo de almohadillas y firmware EEPROM",
-        "Venta de tintas originales Epson, Canon, HP y Brother en Medellín",
-        "Distribución de tóner para impresoras láser HP, Brother y Kyocera",
-        "Venta de repuestos para impresoras: cabezales, almohadillas, rodillos y unidades fusoras",
-        "Reparación y repotenciación de computadores y laptops",
-        "Instalación de unidades de estado sólido SSD y memoria RAM",
-        "Mantenimiento preventivo empresarial para oficinas en el Valle de Aburrá"
+        "Mantenimiento de impresoras de tinta continua Canon, HP y Brother",
+        "Mantenimiento de impresoras láser HP, Brother, Kyocera, Ricoh y Samsung",
+        "Destape y limpieza de cabezales e inyectores",
+        "Cambio físico y reseteo de almohadillas de impresoras",
+        "Suministros y repuestos para impresoras (originales o genéricos declarados según referencia)",
+        "Mantenimiento preventivo y reparación de computadores y portátiles Windows",
+        "Actualización de computadores con unidades de estado sólido SSD y memoria RAM",
       ],
-      "hasOfferCatalog": {
+      hasOfferCatalog: {
         "@type": "OfferCatalog",
-        "name": "Soluciones Técnicas, Repuestos y Suministros",
-        "itemListElement": [
+        name: "Servicios Técnicos y Suministros",
+        itemListElement: [
           {
             "@type": "Offer",
-            "itemOffered": {
+            itemOffered: {
               "@type": "Service",
-              "name": "Revisión y Diagnóstico Técnico en Taller",
-              "description": "Diagnóstico y servicio básico de arranque desde $40.000 COP en taller (Santa Cruz, Medellín). Servicio a domicilio entre $90.000 y $120.000 COP según complejidad, equipo y ubicación. Precio final confirmado por WhatsApp."
+              name: "Diagnóstico Técnico en Taller (Santa Cruz, Medellín)",
+              description:
+                "Diagnóstico técnico en taller desde $40.000 COP, abonable al costo final de la reparación si apruebas el presupuesto.",
             },
-            "price": "40000",
-            "priceCurrency": "COP"
+            price: SITE_CONFIG.pricing.workshopDiagnosticAmount,
+            priceCurrency: "COP",
           },
           {
             "@type": "Offer",
-            "itemOffered": {
+            itemOffered: {
               "@type": "Service",
-              "name": "Destape y Lavado Ultrasónico de Cabezales",
-              "description": "Lavado ultrasónico de inyectores para Epson EcoTank y Canon MegaTank con solventes químicos especiales."
-            }
+              name: "Servicio Técnico a Domicilio en el Valle de Aburrá",
+              description:
+                "Visita técnica a domicilio entre $90.000 y $120.000 COP según complejidad, equipo y ubicación en los 9 municipios del Valle de Aburrá.",
+            },
+            priceSpecification: {
+              "@type": "PriceSpecification",
+              minPrice: "90000",
+              maxPrice: "120000",
+              priceCurrency: "COP",
+            },
           },
           {
             "@type": "Offer",
-            "itemOffered": {
+            itemOffered: {
               "@type": "Service",
-              "name": "Reseteo y Cambio Físico de Almohadillas",
-              "description": "Solución al error de almohadillas al final de su vida útil con firmware oficial y cambio de esponjas."
-            }
+              name: "Destape y Limpieza de Cabezales",
+              description:
+                "Limpieza especializada de inyectores para impresoras de tinta continua Epson y Canon según diagnóstico.",
+            },
           },
           {
             "@type": "Offer",
-            "itemOffered": {
+            itemOffered: {
               "@type": "Service",
-              "name": "Repotenciación de Computadores con SSD y RAM",
-              "description": "Instalación de unidades de estado sólido NVMe/SATA y ampliación de memoria RAM para laptops y PC aumentando velocidad hasta 10 veces."
-            }
-          }
-        ]
-      }
-    }
+              name: "Cambio Físico y Reseteo de Almohadillas",
+              description:
+                "Reemplazo físico de esponjas receptoras y reinicio del contador de almohadillas tras evaluación técnica.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Mantenimiento y Actualización de Computadores con SSD y RAM",
+              description:
+                "Mantenimiento preventivo, limpieza térmica e instalación de discos de estado sólido SSD y memoria RAM para computadores y portátiles Windows.",
+            },
+          },
+        ],
+      },
+    },
   ];
 
   return (
     <html lang="es">
       <head>
-        <link rel="preconnect" href="https://images.unsplash.com" />
-        <link rel="dns-prefetch" href="https://images.unsplash.com" />
         <link rel="preconnect" href="https://img.youtube.com" />
         <link rel="dns-prefetch" href="https://img.youtube.com" />
         <script
