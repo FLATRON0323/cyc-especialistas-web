@@ -34,8 +34,8 @@ const BUSINESSES = [
     tag: "Papelerías y personalizados",
     description:
       "Control de pedidos, materia prima, consumo, sobrante y margen para papelerías y personalizados.",
-    image: "/images/01-tintas-originales-premium.webp",
-    alt: "PaperFlow para control de pedidos y materiales en papelerías y personalizados",
+    image: "/images/paperflow-preview.webp",
+    alt: "PaperFlow: pedidos y materiales bajo control para papelerías y personalizados",
     ctaLabel: "Consultar por WhatsApp →",
     href: buildWhatsAppUrl(
       "Hola, quiero información sobre PaperFlow para control de pedidos, materia prima, consumo, sobrante y margen."
@@ -48,8 +48,8 @@ const BUSINESSES = [
     tag: "Desarrollo digital",
     description:
       "Páginas web, gestión de redes sociales y posicionamiento SEO local para negocios.",
-    image: "/images/05-discos-solidos-ssd.webp",
-    alt: "C&C Software Studio páginas web, redes y posicionamiento SEO local",
+    image: "/images/software-studio-preview.webp",
+    alt: "C&C Software Studio: diseño de páginas web, perfilación de redes sociales y SEO local",
     ctaLabel: "Ver Servicios Web →",
     href: "/servicios-web",
     external: false,

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   Globe,
@@ -533,14 +534,24 @@ export default function ServiciosWebPage() {
 
               <article className="bg-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-5 min-w-0">
                 <div className="space-y-3">
+                  <div className="rounded-xl overflow-hidden border border-slate-800 aspect-[16/9] bg-slate-900">
+                    <Image
+                      src="/images/paperflow-preview.webp"
+                      alt="PaperFlow: pedidos y materiales bajo control para papelerías y personalizados"
+                      width={960}
+                      height={540}
+                      loading="lazy"
+                      sizes="(max-width: 768px) 92vw, 320px"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <span className="inline-block text-xs font-bold uppercase tracking-wider text-cyan-300 bg-cyan-500/10 border border-cyan-500/20 px-2.5 py-1 rounded-full">
                     Software web propio
                   </span>
                   <h3 className="text-xl font-bold text-white">PaperFlow</h3>
                   <p className="text-slate-400 text-sm leading-relaxed">
-                    Herramienta web propia enfocada en agilizar procesos digitales y organización
-                    operativa, creada con arquitectura moderna lista para consulta desde escritorio y
-                    celular.
+                    Herramienta web propia para papelerías y personalizados enfocada en el control
+                    de pedidos, materia prima, consumo, sobrante y margen desde escritorio y celular.
                   </p>
                 </div>
                 <a
