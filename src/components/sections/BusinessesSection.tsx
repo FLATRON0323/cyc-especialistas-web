@@ -22,8 +22,8 @@ const BUSINESSES = [
     tag: "Software SaaS",
     description:
       "Software para talleres técnicos: órdenes, clientes e inventario. Prueba gratis 7 días.",
-    image: "/images/08-computadores-nuevos-usados.webp",
-    alt: "CC Manager software para gestión de talleres técnicos",
+    image: "/images/cc-manager-preview.webp",
+    alt: "Panel de control real de CC Manager para gestión de talleres, inventario y clientes",
     ctaLabel: "Probar gratis 7 días ↗",
     href: SITE_CONFIG.ccmanagerUrl,
     external: true,

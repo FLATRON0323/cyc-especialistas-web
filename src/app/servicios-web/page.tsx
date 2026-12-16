@@ -511,6 +511,17 @@ export default function ServiciosWebPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <article className="bg-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-5 min-w-0">
                 <div className="space-y-3">
+                  <div className="rounded-xl overflow-hidden border border-slate-800 aspect-[16/9] bg-slate-900">
+                    <Image
+                      src="/images/cc-manager-preview.webp"
+                      alt="Panel de control real de CC Manager para gestión de talleres, inventario y clientes"
+                      width={960}
+                      height={416}
+                      loading="lazy"
+                      sizes="(max-width: 768px) 92vw, 320px"
+                      className="w-full h-full object-cover object-left-top"
+                    />
+                  </div>
                   <span className="inline-block text-xs font-bold uppercase tracking-wider text-indigo-300 bg-indigo-500/10 border border-indigo-500/20 px-2.5 py-1 rounded-full">
                     Software a medida propio
                   </span>
