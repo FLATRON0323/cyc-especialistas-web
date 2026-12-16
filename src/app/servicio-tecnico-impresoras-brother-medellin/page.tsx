@@ -16,6 +16,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 import { BROTHER_BRAND_FAQS, buildFaqSchema } from "@/data/faqs";
@@ -167,7 +168,8 @@ export default function ServicioTecnicoBrotherPage() {
               <strong className="text-white">diagnóstico desde $40.000 COP abonable</strong> al
               costo final) o a domicilio (
               <strong className="text-white">$90.000–$120.000 COP</strong> según complejidad,
-              equipo y ubicación).
+              equipo y ubicación); solicítalo por WhatsApp al{" "}
+              <strong className="text-white">{SITE_CONFIG.phoneFormatted}</strong>.
             </p>
 
             {/* Independent Workshop Disclaimer */}
@@ -379,6 +381,7 @@ export default function ServicioTecnicoBrotherPage() {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Internal Links */}

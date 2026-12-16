@@ -15,6 +15,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 import { CAMBIO_PANTALLA_TECLADO_FAQS, buildFaqSchema } from "@/data/faqs";
@@ -123,10 +124,10 @@ export default function CambioPantallaTecladoPage() {
 
             <p className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed">
               Si la pantalla de tu portátil Windows se quebró, muestra manchas, parpadea al abrir la
-              tapa o el teclado dejó de responder en varias teclas, verificamos la referencia exacta por
-              modelo antes de cotizar. Diagnóstico en taller en Santa Cruz desde{" "}
-              <strong className="text-white">$40.000 COP abonable al costo final</strong> si apruebas el
-              trabajo.
+              tapa o el teclado dejó de responder, verificamos la referencia exacta por modelo antes de
+              cotizar en Medellín y los 9 municipios del Valle de Aburrá. Diagnóstico en taller (Santa
+              Cruz) desde <strong className="text-white">$40.000 COP abonable al costo final</strong>;
+              solicita orientación por WhatsApp al <strong className="text-white">{SITE_CONFIG.phoneFormatted}</strong>.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
@@ -287,6 +288,7 @@ export default function CambioPantallaTecladoPage() {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Internal Links */}

@@ -5,17 +5,14 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import HeroSection from "@/components/sections/HeroSection";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
-import QuickDiagnosticSection from "@/components/sections/QuickDiagnosticSection";
+import DeferredQuickDiagnostic from "@/components/sections/DeferredQuickDiagnostic";
 import ServicesSection from "@/components/sections/ServicesSection";
+import BusinessesSection from "@/components/sections/BusinessesSection";
 import CoverageSection from "@/components/sections/CoverageSection";
 import ProblemsSection from "@/components/sections/ProblemsSection";
-import WorkProcessSection from "@/components/sections/WorkProcessSection";
-import ResultsSection from "@/components/sections/ResultsSection";
 import PricingSection from "@/components/sections/PricingSection";
-import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import ProductsSection from "@/components/sections/ProductsSection";
-import YoutubeSection from "@/components/sections/YoutubeSection";
-import SoftwareSection from "@/components/sections/SoftwareSection";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import FAQSection from "@/components/sections/FAQSection";
 
 export const metadata: Metadata = {
@@ -40,17 +37,14 @@ const Home: NextPage = () => {
       <main className="min-h-screen">
         <HeroSection />
         <SeasonalNoticeBanner variant="light" />
-        <QuickDiagnosticSection />
+        <DeferredQuickDiagnostic />
         <ServicesSection />
+        <BusinessesSection />
         <CoverageSection />
         <ProblemsSection />
-        <WorkProcessSection />
-        <ResultsSection />
         <PricingSection />
-        <GoogleReviewBlock variant="dark" id="opiniones" />
         <ProductsSection />
-        <YoutubeSection />
-        <SoftwareSection />
+        <AuthorCredibilityBlock variant="light" />
         <FAQSection faqs={HOME_FAQS} />
       </main>
       <Footer />

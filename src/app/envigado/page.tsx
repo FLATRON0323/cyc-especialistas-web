@@ -160,7 +160,7 @@ export default function EnvigadoPage() {
               </div>
               <h2 className="font-bold text-white text-lg">Consultorios y oficinas en Envigado</h2>
               <p className="text-slate-300 text-sm leading-relaxed">
-                Mantenimiento preventivo y correctivo para impresoras láser HP, Brother y Kyocera o
+                Mantenimiento preventivo y correctivo para impresoras láser HP, Brother, Kyocera, Ricoh, Samsung y Lexmark o
                 multifuncionales de tinta continua que operan a diario en consultorios y despachos.
               </p>
             </div>
@@ -354,10 +354,28 @@ export default function EnvigadoPage() {
                 Servicio técnico Brother <ArrowRight size={12} aria-hidden="true" />
               </Link>
               <Link
-                href="/itagui-sabaneta"
-                className="text-xs text-purple-300 hover:text-purple-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+                href="/servicio-tecnico-impresoras-kyocera-medellin"
+                className="text-xs text-cyan-300 hover:text-cyan-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
               >
-                Hub Itagüí y Sabaneta <ArrowRight size={12} aria-hidden="true" />
+                Servicio técnico Kyocera <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-ricoh-medellin"
+                className="text-xs text-blue-300 hover:text-blue-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Ricoh <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-samsung-medellin"
+                className="text-xs text-indigo-300 hover:text-indigo-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Samsung <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-lexmark-medellin"
+                className="text-xs text-emerald-300 hover:text-emerald-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Lexmark <ArrowRight size={12} aria-hidden="true" />
               </Link>
               <Link
                 href="/sabaneta"

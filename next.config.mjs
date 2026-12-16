@@ -6,6 +6,8 @@ const nextConfig = {
   compress: true,
   images: {
     formats: ["image/avif", "image/webp"],
+    deviceSizes: [480, 768, 1024, 1280],
+    imageSizes: [64, 256, 384],
     minimumCacheTTL: 31536000,
     remotePatterns: [
       {
@@ -25,6 +27,31 @@ const nextConfig = {
         hostname: "img.youtube.com",
       },
     ],
+  },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "www.cycespecialistas.com",
+          },
+        ],
+        destination: "https://cycespecialistas.com/:path*",
+        statusCode: 301,
+      },
+      {
+        source: "/rionegro",
+        destination: "/",
+        statusCode: 301,
+      },
+      {
+        source: "/itagui-sabaneta",
+        destination: "/itagui",
+        statusCode: 301,
+      },
+    ];
   },
   async headers() {
     return [

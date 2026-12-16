@@ -15,6 +15,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, VALLE_DE_ABURRA_MUNICIPALITIES, buildWhatsAppUrl } from "@/config/site";
 import { MANTENIMIENTO_EMPRESAS_FAQS, buildFaqSchema } from "@/data/faqs";
@@ -101,7 +102,7 @@ export default function MantenimientoEmpresasPage() {
     {
       title: "Impresoras y computadores Windows",
       description:
-        "Cubrimos mantenimiento preventivo de impresoras de tinta continua y láser (Epson, Canon, HP, Brother y referencias confirmadas) y equipos Windows.",
+        "Cubrimos mantenimiento preventivo de impresoras de tinta continua y láser (Epson, Canon, HP, Brother, Kyocera, Ricoh, Samsung y Lexmark) y equipos Windows.",
       icon: Printer,
     },
     {
@@ -156,8 +157,10 @@ export default function MantenimientoEmpresasPage() {
             <p className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed">
               Acompañamos a pymes, oficinas, consultorios y comercios en los{" "}
               <strong className="text-white">9 municipios del Valle de Aburrá</strong> con jornadas
-              preventivas programadas para impresoras y computadores Windows, inventario de equipos,
-              informe de estado y cotización transparente de suministros por referencia.
+              preventivas programadas para impresoras (tinta continua y láser) y computadores Windows,
+              con diagnóstico en taller desde <strong className="text-white">$40.000 COP abonable</strong>{" "}
+              o visitas a domicilio (<strong className="text-white">$90.000–$120.000 COP</strong> según
+              caso); coordínalo por WhatsApp al <strong className="text-white">{SITE_CONFIG.phoneFormatted}</strong>.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
@@ -263,6 +266,7 @@ export default function MantenimientoEmpresasPage() {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Internal Links */}
@@ -289,6 +293,30 @@ export default function MantenimientoEmpresasPage() {
                 className="text-xs text-indigo-300 hover:text-indigo-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
               >
                 Servicio técnico Brother <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-kyocera-medellin"
+                className="text-xs text-cyan-300 hover:text-cyan-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Kyocera <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-ricoh-medellin"
+                className="text-xs text-blue-300 hover:text-blue-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Ricoh <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-samsung-medellin"
+                className="text-xs text-indigo-300 hover:text-indigo-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Samsung <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-lexmark-medellin"
+                className="text-xs text-emerald-300 hover:text-emerald-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Lexmark <ArrowRight size={12} aria-hidden="true" />
               </Link>
               <Link
                 href="/servicios/mantenimiento-computadores"

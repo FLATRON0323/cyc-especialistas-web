@@ -16,6 +16,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 
@@ -240,11 +241,18 @@ export default function GuidePageTemplate(props: GuidePageProps) {
             </h1>
 
             {/* Respuesta directa */}
-            <div className="bg-slate-900/90 border border-blue-500/30 rounded-2xl p-5 md:p-6">
-              <p className="text-xs font-black uppercase tracking-wider text-blue-400 mb-2">
+            <div className="bg-slate-900/90 border border-blue-500/30 rounded-2xl p-5 md:p-6 space-y-2.5">
+              <p className="text-xs font-black uppercase tracking-wider text-blue-400">
                 Orientación Técnica Directa
               </p>
               <p className="text-slate-200 text-base md:text-lg leading-relaxed">{directAnswer}</p>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Atendemos en taller (Santa Cruz, Medellín) con{" "}
+                <strong className="text-white">diagnóstico desde $40.000 COP abonable</strong> o a
+                domicilio (<strong className="text-white">$90.000–$120.000 COP</strong> según caso)
+                en los 9 municipios del Valle de Aburrá; solicítalo por WhatsApp al{" "}
+                <strong className="text-white">{SITE_CONFIG.phoneFormatted}</strong>.
+              </p>
             </div>
 
             <div className="flex flex-wrap gap-4 pt-2">
@@ -430,6 +438,7 @@ export default function GuidePageTemplate(props: GuidePageProps) {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Interlinking */}

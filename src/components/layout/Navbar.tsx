@@ -3,7 +3,6 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { MessageCircle, Menu, X, MapPin, Clock, Phone } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 
 const NAV_LINKS = [
@@ -69,14 +68,15 @@ export default function Navbar() {
         <div className="container mx-auto px-6 flex justify-between items-center gap-4">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group py-1 shrink-0">
-            <div className="relative w-12 h-10 sm:w-16 sm:h-12 flex-shrink-0">
+            <div className="relative w-12 h-10 sm:w-16 sm:h-12 flex-shrink-0 flex items-center justify-center">
               <Image
                 src="/logo.webp"
                 alt="C&C Especialistas en Impresión y Computadores"
-                fill
-                priority
+                width={64}
+                height={50}
+                loading="lazy"
                 sizes="(max-width: 768px) 48px, 64px"
-                className="object-contain transform group-hover:scale-105 transition-transform duration-300"
+                className="w-12 h-10 sm:w-16 sm:h-12 object-contain transform group-hover:scale-105 transition-transform duration-300"
               />
             </div>
             <div className="flex flex-col justify-center">
@@ -130,42 +130,35 @@ export default function Navbar() {
       </nav>
 
       {/* Mobile Menu */}
-      <AnimatePresence>
-        {menuOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            className="fixed top-[70px] left-0 w-full bg-white shadow-2xl z-40 border-t border-gray-100 lg:hidden flex flex-col p-6 gap-4"
-          >
-            {NAV_LINKS.map((item) => (
-              <Link
-                key={item.label}
-                href={item.href}
-                onClick={() => setMenuOpen(false)}
-                className="text-base font-bold text-slate-800 hover:text-brand-blue py-1"
-              >
-                {item.label}
-              </Link>
-            ))}
+      {menuOpen && (
+        <div className="fixed top-[70px] left-0 w-full bg-white shadow-2xl z-40 border-t border-gray-100 lg:hidden flex flex-col p-6 gap-4">
+          {NAV_LINKS.map((item) => (
             <Link
-              href="/servicios-web"
+              key={item.label}
+              href={item.href}
               onClick={() => setMenuOpen(false)}
-              className="text-sm font-semibold text-slate-500 hover:text-brand-blue py-1"
+              className="text-base font-bold text-slate-800 hover:text-brand-blue py-1"
             >
-              Servicios Web y Software
+              {item.label}
             </Link>
-            <a
-              href={defaultWaUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-brand-whatsapp text-white w-full py-3.5 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg mt-2"
-            >
-              <MessageCircle size={18} aria-hidden="true" /> Solicitar servicio por WhatsApp
-            </a>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          ))}
+          <Link
+            href="/servicios-web"
+            onClick={() => setMenuOpen(false)}
+            className="text-sm font-semibold text-slate-500 hover:text-brand-blue py-1"
+          >
+            Servicios Web y Software
+          </Link>
+          <a
+            href={defaultWaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-brand-whatsapp text-white w-full py-3.5 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg mt-2"
+          >
+            <MessageCircle size={18} aria-hidden="true" /> Solicitar servicio por WhatsApp
+          </a>
+        </div>
+      )}
     </>
   );
 }

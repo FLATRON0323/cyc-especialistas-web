@@ -7,7 +7,7 @@ export const HOME_FAQS: FAQItem[] = [
   {
     question: "¿Qué servicios técnicos presta C&C Especialistas en el Valle de Aburrá?",
     answer:
-      "Realizamos mantenimiento preventivo y correctivo de impresoras de tinta continua y láser (Epson, Canon, HP, Brother, Kyocera, Ricoh y Samsung), además de mantenimiento, limpieza térmica y actualización con disco sólido SSD y memoria RAM para computadores y portátiles Windows. También cotizamos tintas, tóner y repuestos según referencia y disponibilidad.",
+      "Realizamos mantenimiento preventivo y correctivo de impresoras de tinta continua y láser (Epson, Canon, HP, Brother, Kyocera, Ricoh, Samsung y Lexmark), además de mantenimiento, limpieza térmica y actualización con disco sólido SSD y memoria RAM para computadores y portátiles Windows. También cotizamos tintas, tóner y repuestos según referencia y disponibilidad.",
   },
   {
     question: "¿Cuánto cuesta el diagnóstico en taller y el servicio a domicilio?",
@@ -50,7 +50,7 @@ export const MEDELLIN_FAQS: FAQItem[] = [
   {
     question: "¿Qué marcas y fallas de impresoras reparan en el taller de Santa Cruz?",
     answer:
-      "Atendemos impresoras de tinta continua y láser de marcas como Epson, Canon, HP, Brother, Kyocera, Ricoh y Samsung. Trabajamos destape y limpieza de cabezales, cambio y reseteo de almohadillas, fallas de arrastre de papel y mantenimiento de unidades fusoras.",
+      "Atendemos impresoras de tinta continua y láser de marcas como Epson, Canon, HP, Brother, Kyocera, Ricoh, Samsung y Lexmark. Trabajamos destape y limpieza de cabezales, cambio y reseteo de almohadillas, fallas de arrastre de papel y mantenimiento de unidades fusoras.",
   },
   {
     question: "¿Cuándo conviene llevar el equipo al taller en lugar de pedir domicilio?",
@@ -582,7 +582,7 @@ export const ENVIGADO_FAQS: FAQItem[] = [
   {
     question: "¿Qué equipos de impresión y cómputo reparan para clientes en Envigado?",
     answer:
-      "Trabajamos con impresoras de tinta continua y láser (Epson, Canon, HP, Brother, Kyocera, Ricoh y Samsung) y con computadores y portátiles Windows (limpieza térmica, optimización, cambio de pantalla o teclado y actualización SSD/RAM).",
+      "Trabajamos con impresoras de tinta continua y láser (Epson, Canon, HP, Brother, Kyocera, Ricoh, Samsung y Lexmark) y con computadores y portátiles Windows (limpieza térmica, optimización, cambio de pantalla o teclado y actualización SSD/RAM).",
   },
   {
     question: "¿Cómo agendo una revisión o mantenimiento preventivo en Envigado?",
@@ -784,6 +784,118 @@ export const GIRARDOTA_FAQS: FAQItem[] = [
     question: "¿Qué debo enviar por WhatsApp antes de trasladar un equipo desde Girardota?",
     answer:
       "Envíanos marca y modelo exacto de tu impresora o computador, una foto de la falla o prueba de impresión y tu sector en Girardota. Así validamos viabilidad y te indicamos si conviene taller en Santa Cruz, recogida programada o domicilio.",
+  },
+];
+
+export const KYOCERA_BRAND_FAQS: FAQItem[] = [
+  {
+    question: "¿Son centro de servicio autorizado oficial de Kyocera?",
+    answer:
+      "No. C&C Especialistas es un taller técnico independiente con 18+ años de experiencia en mantenimiento y reparación de impresoras láser y multifuncionales en Medellín y el Valle de Aburrá.",
+  },
+  {
+    question: "¿Qué líneas de impresoras Kyocera atienden en mantenimiento empresarial?",
+    answer:
+      "Atendemos equipos láser monocromáticos y multifuncionales Kyocera ECOSYS (series M, P y FS) y TASKalfa frecuentes en oficinas, notarías, consultorios y pymes, confirmando soporte y repuestos por WhatsApp según la referencia exacta.",
+  },
+  {
+    question: "¿Qué revisan cuando una Kyocera imprime con fondo gris, rayas o atascos en el fusor?",
+    answer:
+      "Inspeccionamos el conjunto de tambor cerámico y unidad reveladora (DK/DV), la cuchilla de limpieza, los rodillos de alimentación y la unidad fusora (FK) para identificar desgaste real antes de cotizar limpieza o reemplazo.",
+  },
+  {
+    question: "¿Cuánto cuesta el diagnóstico en taller y la visita a domicilio para Kyocera?",
+    answer:
+      "El diagnóstico en nuestro taller de Santa Cruz (Medellín) inicia desde $40.000 COP y es abonable al costo final si apruebas el presupuesto. La visita a domicilio en el Valle de Aburrá está entre $90.000 y $120.000 COP según complejidad, equipo y ubicación.",
+  },
+  {
+    question: "¿Cotizan tóner y repuestos para impresoras Kyocera en Medellín?",
+    answer:
+      "Sí. Cotizamos cartuchos de tóner TK, rodillos de arrastre y kits de mantenimiento según referencia y disponibilidad por WhatsApp, aclarando siempre si la opción ofrecida es original o genérica.",
+  },
+];
+
+export const RICOH_BRAND_FAQS: FAQItem[] = [
+  {
+    question: "¿Son servicio técnico autorizado oficial de Ricoh?",
+    answer:
+      "No. C&C Especialistas es un taller técnico independiente con 18+ años de experiencia en Medellín y los 9 municipios del Valle de Aburrá.",
+  },
+  {
+    question: "¿Qué modelos Ricoh atienden para oficinas y centros de copiado?",
+    answer:
+      "Atendemos impresoras y multifuncionales láser Ricoh Aficio MP, SP e IM de escritorio y oficina según modelo exacto. Antes de agendar confirmamos viabilidad y disponibilidad de consumibles o repuestos por WhatsApp.",
+  },
+  {
+    question: "¿Atienden códigos SC y fallas de fusor o tambor en equipos Ricoh?",
+    answer:
+      "Sí. Evaluamos fallas de fusión (códigos SC asociados a temperatura o fusor), desgaste de cilindro OPC, revelador, rodillos de alimentación y atascos en bandeja o dúplex mediante diagnóstico técnico antes de cotizar.",
+  },
+  {
+    question: "¿Cuánto cuesta el diagnóstico y la visita técnica para equipos Ricoh?",
+    answer:
+      "El diagnóstico en nuestro taller de Santa Cruz (Medellín) inicia desde $40.000 COP abonable al costo final de la reparación. Para equipos pesados de oficina ofrecemos visita a domicilio en el Valle de Aburrá entre $90.000 y $120.000 COP según complejidad y ubicación.",
+  },
+  {
+    question: "¿Venden o cotizan tóner por kilo y cartuchos para Ricoh?",
+    answer:
+      "Sí. Cotizamos cartuchos de tóner y tóner por kilo compatible para referencias Ricoh por WhatsApp, declarando siempre si la opción disponible es original o genérica según tu modelo.",
+  },
+];
+
+export const SAMSUNG_BRAND_FAQS: FAQItem[] = [
+  {
+    question: "¿Son centro de servicio autorizado oficial de Samsung?",
+    answer:
+      "No. C&C Especialistas es un taller técnico independiente especializado en mantenimiento y reparación de impresoras láser en Medellín y el Valle de Aburrá, con 18+ años de experiencia.",
+  },
+  {
+    question: "¿Siguen reparando impresoras láser Samsung Xpress, ProXpress y ML/SCX?",
+    answer:
+      "Sí. Aunque la línea de impresión Samsung pasó a gestión de HP, seguimos realizando mantenimiento preventivo, reparación de fusores, cambio de rodillos de arrastre y diagnóstico electrónico para modelos Samsung Xpress, ProXpress, ML y SCX según disponibilidad de repuestos.",
+  },
+  {
+    question: "¿Qué revisan cuando una impresora Samsung no jala papel o imprime con manchas repetitivas?",
+    answer:
+      "Revisamos el rodillo pickup (muy propenso a cristalizarse en series Samsung), la unidad de imagen/tambor, el cartucho de tóner y la unidad fusora para determinar si se corrige con limpieza técnica o cambio de pieza.",
+  },
+  {
+    question: "¿Cuál es la tarifa de diagnóstico en taller y domicilio para Samsung?",
+    answer:
+      "El diagnóstico en taller en Santa Cruz (Medellín) inicia desde $40.000 COP y se abona al costo final si apruebas la reparación. El servicio a domicilio en los 9 municipios del Valle de Aburrá cuesta entre $90.000 y $120.000 COP según caso.",
+  },
+  {
+    question: "¿Cotizan cartuchos de tóner para impresoras Samsung?",
+    answer:
+      "Sí. Cotizamos tóner Samsung (como referencias MLT-D101, D111, D116, D203 y equivalentes) por WhatsApp según modelo y disponibilidad, aclarando siempre si la opción cotizada es original o genérica.",
+  },
+];
+
+export const LEXMARK_BRAND_FAQS: FAQItem[] = [
+  {
+    question: "¿Son centro de servicio autorizado oficial de Lexmark?",
+    answer:
+      "No. C&C Especialistas es un taller técnico independiente con 18+ años de experiencia en mantenimiento y reparación de impresoras empresariales en Medellín y el Valle de Aburrá.",
+  },
+  {
+    question: "¿Qué líneas de impresoras Lexmark atienden para empresas y oficinas?",
+    answer:
+      "Atendemos impresoras láser monocromáticas y multifuncionales empresariales Lexmark (series MS, MX, B, MB y CS frecuentes en oficina), validando previamente por WhatsApp el modelo exacto y la disponibilidad de repuestos.",
+  },
+  {
+    question: "¿Qué fallas frecuentes reparan en impresoras láser Lexmark?",
+    answer:
+      "Atendemos atascos de papel en bandeja o dúplex (errores de alimentación y rodillos pickup), desgaste de unidad fusora y película térmica, manchas o baja densidad por unidad de imagen o tóner, y mantenimiento preventivo empresarial.",
+  },
+  {
+    question: "¿Cuánto cuesta el diagnóstico en taller y la visita a domicilio para Lexmark?",
+    answer:
+      "El diagnóstico en nuestro taller de Santa Cruz (Medellín) inicia desde $40.000 COP y es abonable al costo final si apruebas el presupuesto. La visita a domicilio en el Valle de Aburrá oscila entre $90.000 y $120.000 COP según complejidad, equipo y ubicación.",
+  },
+  {
+    question: "¿Cotizan tóner y unidades de imagen para impresoras Lexmark?",
+    answer:
+      "Sí. Cotizamos cartuchos de tóner y unidades de imagen Lexmark por referencia exacta y disponibilidad vigente vía WhatsApp, declarando siempre si la opción ofrecida es original o genérica.",
   },
 ];
 

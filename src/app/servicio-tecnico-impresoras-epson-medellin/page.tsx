@@ -16,6 +16,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 import { EPSON_BRAND_FAQS, buildFaqSchema } from "@/data/faqs";
@@ -167,7 +168,8 @@ export default function ServicioTecnicoEpsonPage() {
               <strong className="text-white">diagnóstico desde $40.000 COP abonable</strong> al
               costo final) o a domicilio (
               <strong className="text-white">$90.000–$120.000 COP</strong> según complejidad,
-              equipo y ubicación).
+              equipo y ubicación); solicítalo por WhatsApp al{" "}
+              <strong className="text-white">{SITE_CONFIG.phoneFormatted}</strong>.
             </p>
 
             {/* Independent Workshop Disclaimer */}
@@ -282,8 +284,24 @@ export default function ServicioTecnicoEpsonPage() {
               <p className="text-slate-300 text-sm leading-relaxed">
                 Cotizamos botellas de tinta para tu referencia Epson por WhatsApp, confirmando
                 disponibilidad y precio vigente antes de comprar y aclarando siempre si la opción
-                ofrecida es <strong className="text-white">original o genérica</strong>.
+                ofrecida es <strong className="text-white">original o genérica marca Premier</strong>.
               </p>
+              <div className="flex flex-wrap gap-2 pt-1">
+                {[
+                  { label: "Tinta Epson 504", href: "/suministros/tinta-epson-504" },
+                  { label: "Tinta Epson 544", href: "/suministros/tinta-epson-544" },
+                  { label: "Tinta Epson 664", href: "/suministros/tinta-epson-664" },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="inline-flex items-center gap-1 text-xs font-bold text-amber-300 hover:text-amber-200 bg-slate-950 border border-amber-500/30 px-3 py-1.5 rounded-lg transition"
+                  >
+                    <span>{item.label}</span>
+                    <ArrowRight size={12} aria-hidden="true" />
+                  </Link>
+                ))}
+              </div>
             </div>
             <Link
               href="/servicios/venta-suministros"
@@ -377,6 +395,7 @@ export default function ServicioTecnicoEpsonPage() {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Internal Links */}

@@ -37,8 +37,14 @@
 - Girardota
 - La Estrella
 
+## Nuestros 4 Negocios
+1. **Taller C&C Especialistas:** Reparación y mantenimiento de impresoras (tinta continua y láser) y computadores Windows en los 9 municipios del Valle de Aburrá. Contacto por WhatsApp: https://wa.me/573054568996
+2. **CC Manager:** Software para talleres técnicos (órdenes, clientes, inventario y control operativo). Prueba gratis 7 días en https://ccmanager-app.com/
+3. **PaperFlow:** Control de pedidos, materia prima, consumo, sobrante y margen para papelerías y negocios de personalizados. Información y cotización por WhatsApp: https://wa.me/573054568996
+4. **C&C Software Studio:** Páginas web, gestión de redes sociales y posicionamiento SEO local para negocios en https://cycespecialistas.com/servicios-web
+
 ## Servicios Confirmados
-1. **Impresoras de tinta continua y láser (Epson, Canon, HP y Brother; otras marcas se confirman según modelo por WhatsApp):**
+1. **Impresoras de tinta continua y láser (Epson, Canon, HP, Brother, Kyocera, Ricoh, Samsung y Lexmark):**
    - Diagnóstico técnico en taller y a domicilio.
    - Mantenimiento preventivo y correctivo.
    - Destape y limpieza de cabezales e inyectores.
@@ -50,8 +56,8 @@
    - Actualización de rendimiento con discos de estado sólido (SSD) y memoria RAM.
 3. **Suministros y repuestos:**
    - Cotización de tintas, tóner y repuestos según marca, modelo y disponibilidad, aclarando siempre si la opción es original o genérica.
-4. **Servicios web y software (línea aparte):**
-   - Información disponible en https://cycespecialistas.com/servicios-web
+4. **Servicios web y software (línea aparte — C&C Software Studio):**
+   - Creación de páginas web para pymes y talleres, desarrollo de software a medida (desarrollos propios verificables: CC Manager y PaperFlow), perfilación y mejora de redes sociales y posicionamiento SEO/GEO local en https://cycespecialistas.com/servicios-web
 
 ## Páginas Principales del Sitio
 - Inicio (Valle de Aburrá): https://cycespecialistas.com/
@@ -61,12 +67,20 @@
 - Mantenimiento y reparación de computadores Windows: https://cycespecialistas.com/servicios/mantenimiento-computadores
 - Cambio de pantalla y teclado para portátil: https://cycespecialistas.com/cambio-pantalla-teclado-portatil-medellin
 - Venta y cotización de suministros por referencia: https://cycespecialistas.com/servicios/venta-suministros
+  - Tinta Epson 504 (Original y genérica marca Premier — confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/tinta-epson-504
+  - Tinta Epson 544 (Original y genérica marca Premier — confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/tinta-epson-544
+  - Tinta Epson 664 (Original y genérica marca Premier — confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/tinta-epson-664
+  - Tinta HP GT52 y GT53 (sistema de recarga continua — confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/tinta-hp-gt52-gt53
+  - Tinta Canon GI-190 (confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/tinta-canon-gi-190
+  - Tinta Canon GI-11 (confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/tinta-canon-gi-11
+  - Tinta Canon GI-10 (confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/tinta-canon-gi-10
+  - Referencias de tóner para impresoras HP y Samsung (confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/toner-hp-samsung
+  - Tóner por kilo para impresoras Ricoh y HP (confirmar precio y disponibilidad por WhatsApp): https://cycespecialistas.com/suministros/toner-por-kilo-ricoh-hp
 - Mantenimiento preventivo para empresas en el Valle de Aburrá: https://cycespecialistas.com/mantenimiento-empresas-valle-aburra
 - Modalidades (taller, domicilio, recogida programada y videollamada): https://cycespecialistas.com/domicilio-recogida-videollamada
 - Servicio técnico en Medellín (Santa Cruz): https://cycespecialistas.com/medellin
 - Servicio técnico en Bello: https://cycespecialistas.com/bello
 - Servicio técnico en Envigado: https://cycespecialistas.com/envigado
-- Hub de servicio técnico en Itagüí y Sabaneta: https://cycespecialistas.com/itagui-sabaneta
 - Servicio técnico en Itagüí: https://cycespecialistas.com/itagui
 - Servicio técnico en Sabaneta: https://cycespecialistas.com/sabaneta
 - Servicio técnico en La Estrella: https://cycespecialistas.com/la-estrella
@@ -80,6 +94,10 @@
   - Servicio técnico Canon en Medellín y el Valle de Aburrá: https://cycespecialistas.com/servicio-tecnico-impresoras-canon-medellin
   - Servicio técnico HP en Medellín y el Valle de Aburrá: https://cycespecialistas.com/servicio-tecnico-impresoras-hp-medellin
   - Servicio técnico Brother en Medellín y el Valle de Aburrá: https://cycespecialistas.com/servicio-tecnico-impresoras-brother-medellin
+  - Servicio técnico Kyocera en Medellín y el Valle de Aburrá: https://cycespecialistas.com/servicio-tecnico-impresoras-kyocera-medellin
+  - Servicio técnico Ricoh en Medellín y el Valle de Aburrá: https://cycespecialistas.com/servicio-tecnico-impresoras-ricoh-medellin
+  - Servicio técnico Samsung en Medellín y el Valle de Aburrá: https://cycespecialistas.com/servicio-tecnico-impresoras-samsung-medellin
+  - Servicio técnico Lexmark en Medellín y el Valle de Aburrá: https://cycespecialistas.com/servicio-tecnico-impresoras-lexmark-medellin
 - Guías técnicas de fallas frecuentes:
   - Destape de cabezales de impresora: https://cycespecialistas.com/destape-cabezales-impresoras
   - Almohadillas Epson llenas y luces parpadeando: https://cycespecialistas.com/reset-almohadillas-epson

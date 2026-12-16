@@ -15,6 +15,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 import { DOMICILIO_RECOGIDA_VIDEOLLAMADA_FAQS, buildFaqSchema } from "@/data/faqs";
@@ -167,11 +168,11 @@ export default function DomicilioRecogidaVideollamadaPage() {
             </h1>
 
             <p className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed">
-              Cada falla tiene una modalidad que te ahorra tiempo y evita traslados innecesarios. Aquí
-              puedes comparar cuándo traer tu equipo al taller en Santa Cruz (
-              <strong className="text-white">desde $40.000 COP abonable</strong>), cuándo pedir visita a
-              domicilio (<strong className="text-white">$90.000–$120.000 COP según caso</strong>), cómo
-              coordinar recogida programada y qué casos aplican para videollamada.
+              Atendemos impresoras y computadores Windows en los 9 municipios del Valle de Aburrá con
+              cuatro modalidades: taller en Santa Cruz (<strong className="text-white">diagnóstico desde $40.000 COP abonable</strong>),
+              domicilio (<strong className="text-white">$90.000–$120.000 COP según caso</strong>),
+              recogida programada o videollamada de software; coordínalo por WhatsApp al{" "}
+              <strong className="text-white">{SITE_CONFIG.phoneFormatted}</strong>.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
@@ -314,6 +315,7 @@ export default function DomicilioRecogidaVideollamadaPage() {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Internal Links */}

@@ -5,7 +5,7 @@ import { SITE_CONFIG } from "@/config/site";
 export const metadata: Metadata = {
   title: "Impresora Láser Imprime Manchas o Rayas: Causas (Fusor, Tóner, Rodillos) | C&C Especialistas",
   description:
-    "¿Tu impresora láser HP, Brother, Kyocera o Samsung imprime con manchas, rayas negras o tóner suelto? Conoce cuándo es el cartucho de tóner, el tambor o la unidad fusora.",
+    "¿Tu impresora láser HP, Brother, Kyocera, Ricoh, Samsung o Lexmark imprime con manchas, rayas negras o tóner suelto? Conoce cuándo es el cartucho de tóner, el tambor o la unidad fusora.",
   alternates: {
     canonical: `${SITE_CONFIG.domainUrl}/impresora-laser-imprime-manchas-rayas`,
   },
@@ -27,7 +27,7 @@ export default function ImpresoraLaserManchasRayasPage() {
       h1Highlight="manchas o rayas: causas y cuándo traerla al taller"
       directAnswer="Cuando una impresora láser imprime con manchas repetitivas, fondo gris, rayas verticales o tóner que se borra al pasar el dedo, la falla suele estar en el cartucho de tóner, la unidad de tambor (drum), residuos en los rodillos o desgaste en la unidad fusora (filmina y rodillo de presión). Si el defecto continúa tras revisar o probar otro tóner en buen estado, requiere diagnóstico técnico en taller."
       articleHeadline="Por qué una impresora láser imprime con manchas o rayas: tóner, tambor, rodillos y unidad fusora"
-      articleDescription="Guía técnica sobre defectos de impresión en equipos láser HP, Brother, Kyocera, Ricoh y Samsung: causas comunes y cuándo realizar mantenimiento de fusor o rodillos."
+      articleDescription="Guía técnica sobre defectos de impresión en equipos láser HP, Brother, Kyocera, Ricoh, Samsung y Lexmark: causas comunes y cuándo realizar mantenimiento de fusor o rodillos."
       serviceName="Mantenimiento y Reparación de Impresoras Láser (Fusor, Tóner y Rodillos)"
       serviceDescription="Diagnóstico técnico de impresoras láser por manchas, rayas, fijación deficiente de tóner, desgaste de filmina fusora y rodillos en Medellín y el Valle de Aburrá."
       whatsappText="Hola C&C Especialistas, mi impresora láser imprime con manchas o rayas. Te comparto marca, modelo, municipio y foto de una hoja impresa:"
@@ -83,7 +83,7 @@ export default function ImpresoraLaserManchasRayasPage() {
         {
           question: "¿Qué marcas de impresoras láser atienden en Medellín y el Valle de Aburrá?",
           answer:
-            "Atendemos HP LaserJet, Brother, Kyocera, Ricoh y Samsung. Cuando se requieren cartuchos de tóner o repuestos, los cotizamos por referencia y disponibilidad, aclarando siempre si la opción es original o genérica.",
+            "Atendemos HP LaserJet, Brother, Kyocera, Ricoh, Samsung y Lexmark. Cuando se requieren cartuchos de tóner o repuestos, los cotizamos por referencia y disponibilidad, aclarando siempre si la opción es original o genérica.",
         },
         {
           question: "¿Cuánto cuesta el diagnóstico de una impresora láser con manchas o rayas?",
@@ -103,6 +103,10 @@ export default function ImpresoraLaserManchasRayasPage() {
         { label: "Servicio técnico Canon", href: "/servicio-tecnico-impresoras-canon-medellin", colorClass: "text-rose-300 hover:text-rose-200" },
         { label: "Servicio técnico HP", href: "/servicio-tecnico-impresoras-hp-medellin", colorClass: "text-cyan-300 hover:text-cyan-200" },
         { label: "Servicio técnico Brother", href: "/servicio-tecnico-impresoras-brother-medellin", colorClass: "text-indigo-300 hover:text-indigo-200" },
+        { label: "Servicio técnico Kyocera", href: "/servicio-tecnico-impresoras-kyocera-medellin", colorClass: "text-cyan-300 hover:text-cyan-200" },
+        { label: "Servicio técnico Ricoh", href: "/servicio-tecnico-impresoras-ricoh-medellin", colorClass: "text-blue-300 hover:text-blue-200" },
+        { label: "Servicio técnico Samsung", href: "/servicio-tecnico-impresoras-samsung-medellin", colorClass: "text-indigo-300 hover:text-indigo-200" },
+        { label: "Servicio técnico Lexmark", href: "/servicio-tecnico-impresoras-lexmark-medellin", colorClass: "text-emerald-300 hover:text-emerald-200" },
         { label: "Medellín (Santa Cruz)", href: "/medellin", colorClass: "text-slate-200 hover:text-white" },
       ]}
     />

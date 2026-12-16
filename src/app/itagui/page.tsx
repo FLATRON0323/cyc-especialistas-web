@@ -287,12 +287,6 @@ export default function ItaguiPage() {
                 Mantenimiento para empresas <ArrowRight size={12} aria-hidden="true" />
               </Link>
               <Link
-                href="/itagui-sabaneta"
-                className="text-xs text-purple-300 hover:text-purple-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
-              >
-                Hub Itagüí y Sabaneta <ArrowRight size={12} aria-hidden="true" />
-              </Link>
-              <Link
                 href="/sabaneta"
                 className="text-xs text-emerald-400 hover:text-emerald-300 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
               >

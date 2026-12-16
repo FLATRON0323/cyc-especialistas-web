@@ -119,7 +119,7 @@ export default function QuickDiagnosticSection() {
 
   const deviceNames: Record<string, string> = {
     impresora_tinta: "Impresora de tinta continua (Epson / Canon / HP / Brother)",
-    impresora_laser: "Impresora láser (HP / Brother / Kyocera / Ricoh / Samsung)",
+    impresora_laser: "Impresora láser (HP / Brother / Kyocera / Ricoh / Samsung / Lexmark)",
     computador: "Computador o portátil Windows",
     suministros: "Suministro, repuesto o atención para empresa",
   };

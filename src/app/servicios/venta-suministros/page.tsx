@@ -14,9 +14,11 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 import { VENTA_SUMINISTROS_FAQS, buildFaqSchema } from "@/data/faqs";
+import { getInkSupplies, getTonerSupplies, PRICE_AVAILABILITY_NOTICE } from "@/data/supplies";
 
 export const metadata: Metadata = {
   title: "Tintas y tóner por referencia en Medellín | C&C Especialistas",
@@ -86,6 +88,8 @@ export default function VentaSuministrosPage() {
 
   const inkBrands = ["Epson", "Canon", "Brother", "HP"];
   const tonerBrands = ["Ricoh", "Lexmark", "Samsung", "HP", "Canon"];
+  const inkSupplies = getInkSupplies();
+  const tonerSupplies = getTonerSupplies();
 
   return (
     <>
@@ -155,8 +159,103 @@ export default function VentaSuministrosPage() {
 
         <SeasonalNoticeBanner variant="dark" />
 
+        {/* Confirmed Supplies Catalog by Reference */}
+        <section className="max-w-5xl mx-auto px-6 pt-16 pb-6 space-y-12">
+          <div className="space-y-6">
+            <div className="space-y-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-blue-400 bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20">
+                <Droplets size={13} aria-hidden="true" />
+                Tintas por referencia confirmada
+              </span>
+              <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight">
+                Tintas por referencia (Epson, HP y Canon)
+              </h2>
+              <p className="text-slate-300 text-sm md:text-base leading-relaxed">
+                Selecciona tu referencia para ver compatibilidad orientativa, presentación (original o
+                genérica) y cotizar directamente por WhatsApp.{" "}
+                <strong className="text-amber-300">{PRICE_AVAILABILITY_NOTICE}</strong>
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              {inkSupplies.map((supply) => (
+                <Link
+                  key={supply.slug}
+                  href={`/suministros/${supply.slug}`}
+                  className="group bg-slate-900 border border-slate-800 hover:border-amber-500/40 p-6 rounded-2xl flex flex-col justify-between gap-4 transition"
+                >
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2 text-xs">
+                      <span className="font-bold text-blue-300 bg-blue-500/10 border border-blue-500/20 px-2.5 py-1 rounded-lg">
+                        {supply.visualCode}
+                      </span>
+                      <span className="text-slate-400 font-semibold">{supply.typeLabel}</span>
+                    </div>
+                    <h3 className="text-lg font-extrabold text-white group-hover:text-amber-200 transition">
+                      {supply.shortName}
+                    </h3>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      {supply.presentationHighlight
+                        ? `Presentación: ${supply.presentationHighlight}.`
+                        : supply.compatibleBrand}
+                    </p>
+                  </div>
+                  <div className="pt-3 border-t border-slate-800 flex items-center justify-between text-xs font-bold text-amber-300 group-hover:text-amber-200">
+                    <span>Ver referencia y cotizar</span>
+                    <ArrowRight size={14} aria-hidden="true" />
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-6">
+            <div className="space-y-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20">
+                <Layers size={13} aria-hidden="true" />
+                Tóner por referencia y por kilo
+              </span>
+              <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight">
+                Tóner (Samsung, HP y tóner por kilo Ricoh/HP)
+              </h2>
+              <p className="text-slate-300 text-sm md:text-base leading-relaxed">
+                Referencias de tóner para impresoras láser de hogar, oficina y papelería con
+                verificación exacta por modelo.{" "}
+                <strong className="text-amber-300">{PRICE_AVAILABILITY_NOTICE}</strong>
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {tonerSupplies.map((supply) => (
+                <Link
+                  key={supply.slug}
+                  href={`/suministros/${supply.slug}`}
+                  className="group bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-6 rounded-2xl flex flex-col justify-between gap-4 transition"
+                >
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2 text-xs">
+                      <span className="font-bold text-emerald-300 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-lg">
+                        {supply.visualCode}
+                      </span>
+                      <span className="text-slate-400 font-semibold">{supply.typeLabel}</span>
+                    </div>
+                    <h3 className="text-lg font-extrabold text-white group-hover:text-emerald-200 transition">
+                      {supply.shortName}
+                    </h3>
+                    <p className="text-xs text-slate-300 leading-relaxed">{supply.compatibleBrand}</p>
+                  </div>
+                  <div className="pt-3 border-t border-slate-800 flex items-center justify-between text-xs font-bold text-emerald-400 group-hover:text-emerald-300">
+                    <span>Ver referencia y cotizar</span>
+                    <ArrowRight size={14} aria-hidden="true" />
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Supplies Categories */}
-        <section className="max-w-5xl mx-auto px-6 py-16 space-y-12">
+        <section className="max-w-5xl mx-auto px-6 py-12 space-y-12">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Inks */}
             <div className="bg-slate-900 border border-slate-800 p-7 rounded-3xl space-y-5">
@@ -272,6 +371,7 @@ export default function VentaSuministrosPage() {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Internal Links */}

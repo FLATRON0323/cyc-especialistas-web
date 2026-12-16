@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { Poppins, Inter } from "next/font/google";
 import "./globals.css";
 import AIAssistantWidget from "@/components/integrations/AIAssistantWidget";
+import MobileWhatsAppFloat from "@/components/integrations/MobileWhatsAppFloat";
 import { SITE_CONFIG } from "@/config/site";
 
 const poppins = Poppins({
   variable: "--font-poppins",
   subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
+  weight: ["600", "700"],
   display: "swap",
   preload: true,
 });
@@ -15,7 +16,7 @@ const poppins = Poppins({
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "600"],
   display: "swap",
   preload: true,
 });
@@ -99,6 +100,7 @@ export default function RootLayout({
       name: SITE_CONFIG.name,
       founder: {
         "@type": "Person",
+        "@id": `${SITE_CONFIG.domainUrl}/#camilo`,
         name: SITE_CONFIG.founderName,
       },
       url: SITE_CONFIG.domainUrl,
@@ -167,7 +169,7 @@ export default function RootLayout({
       knowsAbout: [
         "Reparación de impresoras Epson EcoTank",
         "Mantenimiento de impresoras de tinta continua Canon, HP y Brother",
-        "Mantenimiento de impresoras láser HP, Brother, Kyocera, Ricoh y Samsung",
+        "Mantenimiento de impresoras láser HP, Brother, Kyocera, Ricoh, Samsung y Lexmark",
         "Destape y limpieza de cabezales e inyectores",
         "Cambio físico y reseteo de almohadillas de impresoras",
         "Suministros y repuestos para impresoras (originales o genéricos declarados según referencia)",
@@ -234,6 +236,19 @@ export default function RootLayout({
         ],
       },
     },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": `${SITE_CONFIG.domainUrl}/#camilo`,
+      name: SITE_CONFIG.founderName,
+      jobTitle: "Técnico especialista en impresoras y computadores",
+      description:
+        "Técnico con 18+ años de experiencia en mantenimiento y reparación de impresoras y computadores en Medellín y el Valle de Aburrá.",
+      sameAs: [SITE_CONFIG.youtube],
+      worksFor: {
+        "@id": `${SITE_CONFIG.domainUrl}/#localbusiness`,
+      },
+    },
   ];
 
   return (
@@ -248,6 +263,7 @@ export default function RootLayout({
       </head>
       <body className={`${inter.className} ${poppins.variable}`}>
         {children}
+        <MobileWhatsAppFloat />
         <AIAssistantWidget />
       </body>
     </html>

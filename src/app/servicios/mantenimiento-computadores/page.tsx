@@ -15,6 +15,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 import { MANTENIMIENTO_COMPUTADORES_FAQS, buildFaqSchema } from "@/data/faqs";
@@ -151,9 +152,10 @@ export default function MantenimientoComputadoresPage() {
             <p className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed">
               Si tu portátil o computador de escritorio Windows está lento, se calienta o tarda en
               encender, realizamos mantenimiento preventivo, limpieza térmica, optimización del sistema
-              y actualizaciones con disco sólido SSD y memoria RAM compatible. Diagnóstico en taller en
-              Santa Cruz desde <strong className="text-white">$40.000 COP abonable</strong> y domicilio
-              entre <strong className="text-white">$90.000 y $120.000 COP</strong> según caso.
+              y actualizaciones con SSD y RAM en los 9 municipios del Valle de Aburrá. Diagnóstico en
+              taller (Santa Cruz, Medellín) desde <strong className="text-white">$40.000 COP abonable</strong>{" "}
+              o domicilio entre <strong className="text-white">$90.000 y $120.000 COP</strong> según caso;
+              solicítalo por WhatsApp al <strong className="text-white">{SITE_CONFIG.phoneFormatted}</strong>.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
@@ -280,6 +282,7 @@ export default function MantenimientoComputadoresPage() {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Internal Links */}

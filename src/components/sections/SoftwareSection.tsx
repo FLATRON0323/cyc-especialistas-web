@@ -19,8 +19,8 @@ export default function SoftwareSection() {
               </h2>
               <p className="text-slate-300 text-sm leading-relaxed">
                 Además de nuestro taller técnico de impresoras y computadores, contamos con una
-                sección dedicada a diseño web, SEO técnico y herramientas digitales como C&amp;C
-                Manager y PaperFlow.
+                sección dedicada a creación de páginas web, perfilación y mejora de redes sociales,
+                SEO local y software propio como CC Manager y PaperFlow.
               </p>
             </div>
           </div>

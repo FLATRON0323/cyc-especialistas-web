@@ -83,9 +83,9 @@ const SERVICES = [
   },
   {
     number: "03",
-    title: "Redes sociales y perfiles",
+    title: "Perfilación y mejora de redes sociales",
     description:
-      "Organización de perfiles comerciales, coherencia visual y acompañamiento en publicación para mantener presencia constante y clara ante clientes locales.",
+      "Perfilación comercial, optimización de biografía y enlaces a WhatsApp, coherencia visual y mejora continua de tus perfiles para generar confianza ante clientes locales.",
     icon: Share2,
     accent: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20",
   },
@@ -507,7 +507,7 @@ export default function ServiciosWebPage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <article className="bg-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-5 min-w-0">
                 <div className="space-y-3">
                   <span className="inline-block text-xs font-bold uppercase tracking-wider text-indigo-300 bg-indigo-500/10 border border-indigo-500/20 px-2.5 py-1 rounded-full">
@@ -527,6 +527,29 @@ export default function ServiciosWebPage() {
                   className="inline-flex items-center gap-2 text-sm font-bold text-blue-400 hover:text-blue-300 transition break-all"
                 >
                   <span>Visitar ccmanager-app.com</span>
+                  <ExternalLink size={14} className="shrink-0" aria-hidden="true" />
+                </a>
+              </article>
+
+              <article className="bg-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-5 min-w-0">
+                <div className="space-y-3">
+                  <span className="inline-block text-xs font-bold uppercase tracking-wider text-cyan-300 bg-cyan-500/10 border border-cyan-500/20 px-2.5 py-1 rounded-full">
+                    Software web propio
+                  </span>
+                  <h3 className="text-xl font-bold text-white">PaperFlow</h3>
+                  <p className="text-slate-400 text-sm leading-relaxed">
+                    Herramienta web propia enfocada en agilizar procesos digitales y organización
+                    operativa, creada con arquitectura moderna lista para consulta desde escritorio y
+                    celular.
+                  </p>
+                </div>
+                <a
+                  href={SITE_CONFIG.paperflowUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm font-bold text-blue-400 hover:text-blue-300 transition break-all"
+                >
+                  <span>Visitar PaperFlow</span>
                   <ExternalLink size={14} className="shrink-0" aria-hidden="true" />
                 </a>
               </article>

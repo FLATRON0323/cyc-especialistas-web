@@ -14,6 +14,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import SeasonalNoticeBanner from "@/components/shared/SeasonalNoticeBanner";
 import ServiceRequestBlock from "@/components/shared/ServiceRequestBlock";
+import AuthorCredibilityBlock from "@/components/shared/AuthorCredibilityBlock";
 import GoogleReviewBlock from "@/components/shared/GoogleReviewBlock";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 import { MANTENIMIENTO_IMPRESORAS_FAQS, buildFaqSchema } from "@/data/faqs";
@@ -165,11 +166,11 @@ export default function MantenimientoImpresorasPage() {
             <p className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed">
               Ponemos a punto tu impresora de tinta continua o láser antes de que aparezcan atascos,
               rayas o bloqueos por suciedad acumulada. Trabajamos con{" "}
-              <strong className="text-white">Epson, Canon, HP y Brother</strong> (otras marcas se
-              confirman según modelo por WhatsApp), con{" "}
+              <strong className="text-white">Epson, Canon, HP, Brother, Kyocera, Ricoh, Samsung y Lexmark</strong>{" "}
+              en los 9 municipios del Valle de Aburrá, con{" "}
               <strong className="text-white">diagnóstico en taller desde $40.000 COP abonable</strong>{" "}
-              al costo final y <strong className="text-white">domicilio entre $90.000 y $120.000 COP</strong>{" "}
-              según complejidad, equipo y ubicación.
+              y <strong className="text-white">domicilio entre $90.000 y $120.000 COP</strong>{" "}
+              según caso; agéndalo por WhatsApp al <strong className="text-white">{SITE_CONFIG.phoneFormatted}</strong>.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
@@ -337,6 +338,7 @@ export default function MantenimientoImpresorasPage() {
           </div>
         </section>
 
+        <AuthorCredibilityBlock variant="dark" />
         <GoogleReviewBlock variant="dark" />
 
         {/* Internal Links */}
@@ -369,6 +371,30 @@ export default function MantenimientoImpresorasPage() {
                 className="text-xs text-indigo-300 hover:text-indigo-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
               >
                 Servicio técnico Brother <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-kyocera-medellin"
+                className="text-xs text-cyan-300 hover:text-cyan-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Kyocera <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-ricoh-medellin"
+                className="text-xs text-blue-300 hover:text-blue-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Ricoh <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-samsung-medellin"
+                className="text-xs text-indigo-300 hover:text-indigo-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Samsung <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-lexmark-medellin"
+                className="text-xs text-emerald-300 hover:text-emerald-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Lexmark <ArrowRight size={12} aria-hidden="true" />
               </Link>
               <Link
                 href="/servicios/reparacion-impresoras"

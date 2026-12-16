@@ -2,7 +2,6 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { X, Sparkles, MessageCircle, ChevronRight, CheckCircle2 } from "lucide-react";
-import { AnimatePresence, motion } from "framer-motion";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/config/site";
 
 export default function AIAssistantWidget() {
@@ -52,17 +51,13 @@ export default function AIAssistantWidget() {
 
   return (
     <>
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: 20, scale: 0.95 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.95, y: 20 }}
-            className="fixed bottom-24 right-4 sm:right-6 left-4 sm:left-auto w-[calc(100vw-2rem)] sm:w-96 bg-white shadow-2xl rounded-3xl border border-gray-100 overflow-hidden z-[100] flex flex-col"
-            style={{ maxHeight: "480px" }}
-            role="dialog"
-            aria-label="Asistente de orientación técnica"
-          >
+      {isOpen && (
+        <div
+          className="fixed bottom-20 sm:bottom-24 right-4 sm:right-6 left-4 sm:left-auto w-[calc(100vw-2rem)] sm:w-96 bg-white shadow-2xl rounded-3xl border border-gray-100 overflow-hidden z-[100] flex flex-col"
+          style={{ maxHeight: "480px" }}
+          role="dialog"
+          aria-label="Asistente de orientación técnica"
+        >
             {/* Header */}
             <div className="bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 p-4 text-white flex justify-between items-center border-b border-white/10">
               <div className="flex items-center gap-2.5">
@@ -163,9 +158,8 @@ export default function AIAssistantWidget() {
                 </p>
               </div>
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          </div>
+      )}
 
       {/* Main Floating Trigger Button */}
       <button
@@ -173,7 +167,7 @@ export default function AIAssistantWidget() {
         onClick={() => setIsOpen(!isOpen)}
         aria-label={isOpen ? "Cerrar asistente de diagnóstico" : "Abrir asistente técnico de diagnóstico"}
         aria-expanded={isOpen}
-        className="fixed bottom-6 right-6 bg-gradient-to-r from-slate-950 via-brand-blue to-blue-700 text-white px-4 py-3 rounded-full shadow-2xl hover:scale-105 transition-all flex items-center gap-2.5 z-[100] border-2 border-white/20 group hover:shadow-brand-blue/40"
+        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 bg-gradient-to-r from-slate-950 via-brand-blue to-blue-700 text-white px-4 py-3 rounded-full shadow-2xl hover:scale-105 transition-all flex items-center gap-2.5 z-[100] border-2 border-white/20 group hover:shadow-brand-blue/40"
       >
         <Sparkles size={18} className="text-brand-accent group-hover:rotate-12 transition-transform" aria-hidden="true" />
         <span className="text-xs font-bold tracking-wide hidden sm:inline">Diagnóstico Preliminar</span>

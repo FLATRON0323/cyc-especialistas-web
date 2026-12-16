@@ -113,7 +113,7 @@ export default function MedellinPage() {
             <p className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed">
               Nuestro taller principal está en <strong className="text-white">{SITE_CONFIG.address}</strong>.
               Atendemos reparación y mantenimiento de impresoras (Epson, Canon, HP, Brother, Kyocera,
-              Ricoh y Samsung) y computadores Windows para hogares, oficinas y empresas en Medellín,
+              Ricoh, Samsung y Lexmark) y computadores Windows para hogares, oficinas y empresas en Medellín,
               con <strong className="text-white">diagnóstico en taller desde $40.000 (abonable al costo final)</strong>{" "}
               y <strong className="text-white">domicilio entre $90.000 y $120.000</strong> según complejidad,
               equipo y ubicación.
@@ -335,6 +335,30 @@ export default function MedellinPage() {
                 className="text-xs text-indigo-300 hover:text-indigo-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
               >
                 Servicio técnico Brother <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-kyocera-medellin"
+                className="text-xs text-cyan-300 hover:text-cyan-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Kyocera <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-ricoh-medellin"
+                className="text-xs text-blue-300 hover:text-blue-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Ricoh <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-samsung-medellin"
+                className="text-xs text-indigo-300 hover:text-indigo-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Samsung <ArrowRight size={12} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/servicio-tecnico-impresoras-lexmark-medellin"
+                className="text-xs text-emerald-300 hover:text-emerald-200 font-bold bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl transition inline-flex items-center gap-1"
+              >
+                Servicio técnico Lexmark <ArrowRight size={12} aria-hidden="true" />
               </Link>
               <Link
                 href="/destape-cabezales-impresoras"

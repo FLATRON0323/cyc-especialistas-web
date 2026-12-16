@@ -15,18 +15,8 @@ export default function HeroSection() {
 
   return (
     <>
-      <section className="relative bg-white pt-10 pb-20 overflow-hidden border-b border-gray-100">
-        {/* Background accents */}
-        <div
-          className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-brand-blue/10 rounded-full blur-3xl mix-blend-multiply opacity-60 pointer-events-none"
-          aria-hidden="true"
-        />
-        <div
-          className="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-brand-accent/20 rounded-full blur-3xl mix-blend-multiply opacity-60 pointer-events-none"
-          aria-hidden="true"
-        />
-
-        <div className="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-12 relative z-10">
+      <section className="relative bg-white pt-10 pb-16 overflow-hidden border-b border-gray-100">
+        <div className="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-10 relative z-10">
           <div className="lg:w-1/2 text-center lg:text-left pt-4 lg:pt-0">
             {/* Local Authority Pill */}
             <div className="inline-flex items-center gap-2 bg-slate-50 border border-gray-200 shadow-sm px-4 py-2 rounded-full mb-5">
@@ -80,7 +70,8 @@ export default function HeroSection() {
               <span className="text-brand-blue">Brother</span> •{" "}
               <span className="text-brand-blue">Kyocera</span> •{" "}
               <span className="text-brand-blue">Ricoh</span> •{" "}
-              <span className="text-brand-blue">Samsung</span>
+              <span className="text-brand-blue">Samsung</span> •{" "}
+              <span className="text-brand-blue">Lexmark</span>
             </p>
 
             {/* CTA Buttons */}
@@ -130,7 +121,7 @@ export default function HeroSection() {
                   width={800}
                   height={600}
                   priority
-                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 448px, 512px"
                   className="w-full object-cover transform group-hover:scale-105 transition-transform duration-700 aspect-[4/3]"
                 />
 
