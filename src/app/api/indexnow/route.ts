@@ -1,5 +1,6 @@
 import { timingSafeEqual } from "crypto";
 import { NextResponse } from "next/server";
+import sitemap from "@/app/sitemap";
 import { SITE_CONFIG } from "@/config/site";
 
 function isAuthorized(request: Request): boolean {
@@ -56,28 +57,7 @@ export async function POST(request: Request) {
   const key = "a8f3b92c4e1d706598c12e34fa5b67cd";
   const keyLocation = `${SITE_CONFIG.domainUrl}/${key}.txt`;
 
-  const urlList = [
-    SITE_CONFIG.domainUrl,
-    `${SITE_CONFIG.domainUrl}/medellin`,
-    `${SITE_CONFIG.domainUrl}/bello`,
-    `${SITE_CONFIG.domainUrl}/envigado`,
-    `${SITE_CONFIG.domainUrl}/itagui`,
-    `${SITE_CONFIG.domainUrl}/copacabana`,
-    `${SITE_CONFIG.domainUrl}/caldas`,
-    `${SITE_CONFIG.domainUrl}/girardota`,
-    `${SITE_CONFIG.domainUrl}/la-estrella`,
-    `${SITE_CONFIG.domainUrl}/sabaneta`,
-    `${SITE_CONFIG.domainUrl}/servicio-tecnico-impresoras-kyocera-medellin`,
-    `${SITE_CONFIG.domainUrl}/servicio-tecnico-impresoras-ricoh-medellin`,
-    `${SITE_CONFIG.domainUrl}/servicio-tecnico-impresoras-samsung-medellin`,
-    `${SITE_CONFIG.domainUrl}/servicio-tecnico-impresoras-lexmark-medellin`,
-    `${SITE_CONFIG.domainUrl}/reset-almohadillas-epson`,
-    `${SITE_CONFIG.domainUrl}/destape-cabezales-impresoras`,
-    `${SITE_CONFIG.domainUrl}/impresora-no-imprime-color`,
-    `${SITE_CONFIG.domainUrl}/impresora-no-reconoce-cartucho-tinta`,
-    `${SITE_CONFIG.domainUrl}/impresora-laser-imprime-manchas-rayas`,
-    `${SITE_CONFIG.domainUrl}/servicios-web`,
-  ];
+  const urlList = sitemap().map((entry) => entry.url);
 
   try {
     const response = await fetch("https://api.indexnow.org/IndexNow", {

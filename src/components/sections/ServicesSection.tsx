@@ -48,7 +48,7 @@ const CATEGORIES = [
       "Redes sociales y posicionamiento SEO local",
       "Software a medida (CC Manager, PaperFlow)",
     ],
-    ctaLabel: "Ver /servicios-web",
+    ctaLabel: "Ver Servicios Web",
     href: "/servicios-web",
   },
 ] as const;
